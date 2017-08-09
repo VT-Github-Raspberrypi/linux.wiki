@@ -1,4 +1,4 @@
-Welcome to the linux wiki!
+Welcome to the VotaryTech linux wiki!
 
 # Boot up steps for Raspberry pi 3 Kernel-4.12.3 64bit ARMv8 using bcm2837 dts.
 
